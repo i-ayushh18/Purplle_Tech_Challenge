@@ -1,0 +1,105 @@
+{
+  "stores": [
+    {
+      "store_id": "STORE_BLR_002",
+      "name": "Brigade Road",
+      "city": "Bangalore",
+      "open_hours": "10:00-22:00",
+      "cameras": [
+        {
+          "camera_id": "CAM_ENTRY_01",
+          "clip": "CAM 1.mp4",
+          "role": "entry_exit",
+          "zones": [],
+          "notes": "Glass entry door, left wall"
+        },
+        {
+          "camera_id": "CAM_FLOOR_01",
+          "clip": "CAM 2.mp4",
+          "role": "floor",
+          "zones": ["MAKEUP", "FRAGRANCE", "SKINCARE"],
+          "notes": "Main floor — F.O.H, makeup display unit, fragrance bay"
+        },
+        {
+          "camera_id": "CAM_BILLING_01",
+          "clip": "CAM 3.mp4",
+          "role": "billing",
+          "zones": ["BILLING"],
+          "notes": "Cash counter, right wall"
+        },
+        {
+          "camera_id": "CAM_SKINCARE_01",
+          "clip": "CAM 4.mp4",
+          "role": "floor",
+          "zones": ["SKINCARE", "ACCESSORIES"],
+          "notes": "Back wall — EB Korean, Good Vibes, DermDoc, Minimalist, Aqualogica, Lakme Skin, Accessories"
+        },
+        {
+          "camera_id": "CAM_FRAGRANCE_01",
+          "clip": "CAM 5.mp4",
+          "role": "floor",
+          "zones": ["FRAGRANCE", "MAKEUP"],
+          "notes": "Left-centre — Fragrance bay, Nail Unit, PMU area"
+        }
+      ],
+      "zones": [
+        {
+          "zone_id": "SKINCARE",
+          "sku_zone": "skin",
+          "display_name": "Skincare & K-Beauty",
+          "brands": [
+            "Good Vibes",
+            "DermDoc",
+            "Minimalist",
+            "Aqualogica",
+            "Lakme Skin",
+            "EB Korean",
+            "The Face Shop",
+            "CosRX",
+            "Beauty of Joseon",
+            "COSRX"
+          ],
+          "pos_departments": ["skin"]
+        },
+        {
+          "zone_id": "MAKEUP",
+          "sku_zone": "makeup",
+          "display_name": "Makeup",
+          "brands": [
+            "Faces Canada",
+            "NY Bae",
+            "Maybelline",
+            "Lakme",
+            "Colorbar",
+            "Sugar",
+            "Swiss Beauty",
+            "Renee",
+            "Alps Goodness"
+          ],
+          "pos_departments": ["makeup"]
+        },
+        {
+          "zone_id": "FRAGRANCE",
+          "sku_zone": "fragrance",
+          "display_name": "Fragrance & Nail",
+          "brands": ["Carmesi"],
+          "pos_departments": ["fragrance", "personal-care"]
+        },
+        {
+          "zone_id": "ACCESSORIES",
+          "sku_zone": "accessories",
+          "display_name": "Accessories & Hair",
+          "brands": ["Alps Goodness", "Bare Anatomy", "GUBB"],
+          "pos_departments": ["hair", "bath-and-body", "personal-care"]
+        },
+        {
+          "zone_id": "BILLING",
+          "sku_zone": "billing",
+          "display_name": "Cash Counter",
+          "brands": [],
+          "pos_departments": []
+        }
+      ]
+    }
+  ]
+}

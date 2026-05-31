@@ -1,0 +1,17 @@
+# Custom ByteTrack config — Brigade Road CCTV pipeline
+# Starts from ultralytics defaults, tuned for frame_step > 1 and real retail footage.
+#
+# Changes vs defaults:
+#   track_low_thresh : 0.05  (vs 0.1)  — pick up partially occluded people
+#   track_buffer     : 60   (vs 30)   — keep lost tracks longer across skipped frames
+#   match_thresh     : 0.65 (vs 0.8)  — more lenient IoU; person moves further between
+#                                        sampled frames when frame_step=3
+#   fuse_score       : True            — required by this ultralytics version
+
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.05
+new_track_thresh: 0.25
+track_buffer: 120
+match_thresh: 0.7
+fuse_score: True

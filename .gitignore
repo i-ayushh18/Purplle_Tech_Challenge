@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+
+# Database — reviewer must start fresh, never commit stale DB
+data/store_intel.db
+
+# Large video files — place clips under cctv_dataset/CCTV Footage/
+cctv_dataset/
+CCTV Footage/
+*.zip
+
+# Pipeline output — regenerated each run
+data/events_real.jsonl
+data/real_events_cam1_test.jsonl
+
+# Debug frames captured during development
+data/frames/
+data/snapshots/
+
+# Source reference documents (not submission deliverables)
+*.pdf
+*.xlsx
+Brigade_Bangalore_10_April_26*.csv
