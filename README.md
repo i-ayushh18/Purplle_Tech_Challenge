@@ -10,7 +10,7 @@ Processes raw CCTV footage → structured behavioural events → real-time store
 All commands run from inside the repo root directory.
 
 ```bash
-git clone <repo-url> && cd <repo-name>
+git clone https://github.com/i-ayushh18/Purplle_Tech_Challenge.git && cd Purplle_Tech_Challenge
 docker compose up -d --build
 pip install -r requirements.txt
 python -m pipeline.mock_generator && python -m pipeline.feed_api
